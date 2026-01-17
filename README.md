@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AgroCast
 
 AgroCast is a smart weather and agricultural insights platform designed to help farmers plan and protect their crops. It provides real-time weather data, agricultural recommendations, disaster alerts, and air quality information.
@@ -169,3 +170,6 @@ This project is private and proprietary.
 Weather data provided by [OpenWeatherMap](https://openweathermap.org)
 Map tiles by [OpenStreetMap](https://www.openstreetmap.org/copyright)
 # cc-agro-app
+=======
+# wheatherr-app
+>>>>>>> 77f2dd291d4ed349be99b4fb132d440ea56749bf
